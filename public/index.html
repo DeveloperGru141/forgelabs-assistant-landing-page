@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f4ee" />
+    <meta name="description" content="Meet the ForgeLabs WhatsApp assistant: a conversational bot with context, practical tools, and a session built to survive deployments." />
+    <title>ForgeLabs Assistant — Helpful, right in the conversation</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="#top" aria-label="ForgeLabs Assistant home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M8 10.5A5.5 5.5 0 0 1 13.5 5h14A5.5 5.5 0 0 1 33 10.5v9a5.5 5.5 0 0 1-5.5 5.5h-7l-7.8 6v-6.2A5.5 5.5 0 0 1 8 19.5v-9Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M15 15h11M15 20h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+              <circle cx="31.5" cy="30.5" r="4.5" fill="#C8EF78" stroke="#152A27" stroke-width="1.5" />
+            </svg>
+          </span>
+          <span class="brand-copy"><strong>ForgeLabs</strong><span>Conversational assistant</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Open navigation</span>
+          <span></span><span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#capabilities">What it does</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#milestones">Milestones</a>
+          <a class="nav-cta" href="#stack">Explore the build <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A WhatsApp assistant by ForgeLabs</div>
+          <h1 id="hero-title">Good conversations.<br /><em>Useful follow-through.</em></h1>
+          <p class="hero-description">A conversational assistant that understands the thread, brings the right tools into the moment, and replies where the conversation is already happening.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#capabilities">Explore its capabilities <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-trust" aria-label="Assistant qualities">
+            <span><i aria-hidden="true">✓</i> Conversational</span>
+            <span><i aria-hidden="true">✓</i> Tool-enabled</span>
+            <span><i aria-hidden="true">✓</i> Built for continuity</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Illustrative chat showing the assistant summarizing a document">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="float-label label-context"><span class="label-icon label-sun">✳</span><span><b>Context aware</b><small>Keeps the thread in mind</small></span></div>
+          <div class="phone-card">
+            <div class="phone-topline"><span></span><span></span><span></span><span class="phone-time">9:41</span></div>
+            <div class="chat-topbar">
+              <span class="chat-avatar">F<span class="online-dot"></span></span>
+              <span class="chat-identity"><b>ForgeLabs Assistant</b><small>Usually replies in a moment</small></span>
+              <span class="chat-more" aria-hidden="true">•••</span>
+            </div>
+            <div class="chat-thread">
+              <div class="chat-date">TODAY</div>
+              <div class="message message-user">Can you pull out the key ideas in this PDF?<small>9:40</small></div>
+              <div class="attachment"><span class="pdf-icon">PDF</span><span><b>Project notes.pdf</b><small>Document · 8 pages</small></span><span class="attachment-check">✓</span></div>
+              <div class="message message-bot">Sure. I found three useful takeaways to start with.<small>9:41 <span class="read-ticks">✓✓</span></small></div>
+              <div class="takeaway-list"><span>01</span> The main goal is to make everyday tasks easier to complete.</div>
+              <div class="typing"><i></i><i></i><i></i><span>Thinking through the details</span></div>
+            </div>
+            <div class="chat-compose"><span>Message ForgeLabs Assistant</span><span class="send-icon" aria-hidden="true">↑</span></div>
+          </div>
+          <div class="float-label label-tools"><span class="tool-glyph" aria-hidden="true">↗</span><span><b>Tools, when useful</b><small>Search · read · remember · act</small></span></div>
+          <div class="hero-stamp"><span>BUILT FOR</span><b>the flow<br />of chat</b><span class="stamp-sparkle" aria-hidden="true">✳</span></div>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"><span></span></div>
+
+      <section class="conversation-section section-shell" id="capabilities" aria-labelledby="conversation-title">
+        <div class="section-heading heading-split">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> One assistant, many moments</div>
+            <h2 id="conversation-title">Helpful feels <em>human.</em><br />Useful feels effortless.</h2>
+          </div>
+          <p>Ask a question, share a file, or make a plan. The assistant follows the conversation and brings in a tool when it can move things forward.</p>
+        </div>
+
+        <div class="conversation-grid">
+          <article class="conversation-card card-cafe">
+            <div class="photo-wrap">
+              <img src="/images/chat-cafe.jpg" alt="A woman smiling as she reads a message on her phone at a cafe" loading="lazy" />
+              <span class="photo-badge"><span class="tiny-online"></span> Example conversation</span>
+              <div class="photo-chat chat-left">
+                <span class="chat-kicker">YOU</span>
+                <p>Can you make this easier to understand?</p>
+              </div>
+              <div class="photo-chat chat-right">
+                <span class="chat-kicker">FORGELABS ASSISTANT</span>
+                <p>Of course. Here’s the short version…</p>
+              </div>
+            </div>
+            <div class="conversation-caption"><span class="caption-number">01</span><div><h3>Explain it clearly</h3><p>Answers that meet the question, the context, and the person asking.</p></div><span class="caption-arrow" aria-hidden="true">↗</span></div>
+          </article>
+
+          <article class="conversation-card card-home">
+            <div class="photo-wrap">
+              <img src="/images/chat-home.jpg" alt="A man relaxing at home while using his smartphone" loading="lazy" />
+              <span class="photo-badge"><span class="tiny-online"></span> Example conversation</span>
+              <div class="photo-chat chat-left">
+                <span class="chat-kicker">YOU</span>
+                <p>What are the main points in this document?</p>
+              </div>
+              <div class="photo-chat chat-right">
+                <span class="chat-kicker">FORGELABS ASSISTANT</span>
+                <p>I’ll read it and give you the essentials.</p>
+              </div>
+            </div>
+            <div class="conversation-caption"><span class="caption-number">02</span><div><h3>Get to the point</h3><p>Documents and links become useful answers without leaving chat.</p></div><span class="caption-arrow" aria-hidden="true">↗</span></div>
+          </article>
+
+          <article class="conversation-card card-friends">
+            <div class="photo-wrap">
+              <img src="/images/chat-friends.jpg" alt="Two friends sharing a phone and smiling together" loading="lazy" />
+              <span class="photo-badge"><span class="tiny-online"></span> Example conversation</span>
+              <div class="photo-chat chat-left">
+                <span class="chat-kicker">YOU</span>
+                <p>Remind us before we head out?</p>
+              </div>
+              <div class="photo-chat chat-right">
+                <span class="chat-kicker">FORGELABS ASSISTANT</span>
+                <p>Absolutely. I’ll remind the group at six.</p>
+              </div>
+            </div>
+            <div class="conversation-caption"><span class="caption-number">03</span><div><h3>Keep plans moving</h3><p>Reminders and group-aware tools help turn a conversation into a next step.</p></div><span class="caption-arrow" aria-hidden="true">↗</span></div>
+          </article>
+        </div>
+        <p class="illustrative-note">The photos and example messages are illustrative; no private conversations are shown.</p>
+
+        <div class="capability-strip">
+          <div class="capability-intro"><span class="eyebrow"><span class="eyebrow-dot"></span> More than chat</span><h3>A useful toolbelt,<br />inside one conversation.</h3></div>
+          <div class="capability-item"><span class="capability-icon icon-lime">⌕</span><div><b>Find and understand</b><p>Web search, link summaries, PDF and document reading.</p></div></div>
+          <div class="capability-item"><span class="capability-icon icon-peach">↗</span><div><b>Remember and organize</b><p>Conversation context, saved preferences, contacts and reminders.</p></div></div>
+          <div class="capability-item"><span class="capability-icon icon-blue">♫</span><div><b>Create and communicate</b><p>Voice notes, image generation, stickers and media support.</p></div></div>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+        <div class="section-shell how-inner">
+          <div class="section-heading heading-split how-heading">
+            <div><div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> Under the hood</div><h2 id="how-title">A simple exchange.<br /><em>A thoughtful system.</em></h2></div>
+            <p>A message passes through a small set of focused layers. Each one helps the assistant answer with the right context and only the tools the request needs.</p>
+          </div>
+          <div class="flow-track" aria-label="How a message becomes a reply">
+            <article class="flow-step"><span class="flow-index">01</span><div class="flow-icon icon-message" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 7.5A3.5 3.5 0 0 1 8.5 4h15A3.5 3.5 0 0 1 27 7.5v11a3.5 3.5 0 0 1-3.5 3.5h-8l-7 5v-5.2A3.5 3.5 0 0 1 5 18.5v-11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 11h12M10 15h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>A message arrives</h3><p>Baileys receives a WhatsApp message and routes it into the assistant.</p><span class="flow-tech">WhatsApp Web · Baileys</span></article>
+            <span class="flow-connector" aria-hidden="true">→</span>
+            <article class="flow-step"><span class="flow-index">02</span><div class="flow-icon icon-context" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4v4m0 16v4M4 16h4m16 0h4M7.5 7.5l2.8 2.8m11.4 11.4 2.8 2.8m0-17-2.8 2.8m-11.4 11.4-2.8 2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="2" fill="currentColor"/></svg></div><h3>Context is assembled</h3><p>Recent chat, a saved summary, and relevant preferences shape the reply.</p><span class="flow-tech">Conversation memory · SQLite</span></article>
+            <span class="flow-connector" aria-hidden="true">→</span>
+            <article class="flow-step"><span class="flow-index">03</span><div class="flow-icon icon-tools" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m20.5 6.5 5-2 2 2-2 5-4.5 4.5-5-5 4.5-4.5ZM13.5 13.5l5 5-9.8 9.8a3.54 3.54 0 0 1-5-5l9.8-9.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m7.2 24.8 1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>A tool joins in</h3><p>The agent can search, read a file, find a contact, or schedule a reminder.</p><span class="flow-tech">LLM · modular plugins</span></article>
+            <span class="flow-connector" aria-hidden="true">→</span>
+            <article class="flow-step"><span class="flow-index">04</span><div class="flow-icon icon-reply" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M27 5 14.5 17.5M27 5l-8 23-4.5-10.5L4 13l23-8Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>A useful reply returns</h3><p>The assistant responds in the same chat, with the result or a clear next step.</p><span class="flow-tech">WhatsApp · message queue</span></article>
+          </div>
+          <div class="flow-bottomline"><span class="flow-bottom-icon" aria-hidden="true">✳</span><p>Each tool has a defined job. The assistant chooses a capability when it helps answer the request, then returns the result in a conversational way.</p></div>
+        </div>
+      </section>
+
+      <section class="stack-section section-shell" id="stack" aria-labelledby="stack-title">
+        <div class="section-heading heading-split">
+          <div><div class="eyebrow"><span class="eyebrow-dot"></span> The technology behind it</div><h2 id="stack-title">Built from pieces<br />that <em>work together.</em></h2></div>
+          <p>A practical stack for messaging, language, memory, tools, and reliable operations. Every part has a clear place in the flow.</p>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-card stack-messaging"><div class="stack-card-top"><span class="stack-number">01</span><span class="stack-symbol symbol-whatsapp" aria-hidden="true">◌</span></div><span class="stack-label">MESSAGING LAYER</span><h3>Node.js + TypeScript</h3><p>Runs the bot and its HTTP health server, with Baileys connecting through the WhatsApp Web protocol.</p><div class="stack-tags"><span>Baileys</span><span>Node.js 22</span><span>TypeScript</span></div></article>
+          <article class="stack-card stack-language"><div class="stack-card-top"><span class="stack-number">02</span><span class="stack-symbol symbol-language" aria-hidden="true">✳</span></div><span class="stack-label">LANGUAGE + REASONING</span><h3>Groq / OpenRouter</h3><p>A configurable language-model layer powers conversational responses and tool selection.</p><div class="stack-tags"><span>Tool calling</span><span>Configurable provider</span></div></article>
+          <article class="stack-card stack-memory"><div class="stack-card-top"><span class="stack-number">03</span><span class="stack-symbol symbol-memory" aria-hidden="true">▦</span></div><span class="stack-label">MEMORY + RECOVERY</span><h3>SQLite + Turso</h3><p>SQLite stores chat context and preferences. Authenticated WhatsApp session bundles are backed up to Turso for restore after a deploy.</p><div class="stack-tags"><span>Chat memory</span><span>Session bundles</span></div></article>
+          <article class="stack-card stack-tools"><div class="stack-card-top"><span class="stack-number">04</span><span class="stack-symbol symbol-tools" aria-hidden="true">⌘</span></div><span class="stack-label">CAPABILITY LAYER</span><h3>Modular plugins</h3><p>Small tools handle focused tasks, from web lookup and PDFs to contacts, groups, scheduling, voice, and creative media.</p><div class="stack-tags"><span>Search</span><span>PDFs</span><span>Voice</span><span>FLUX images</span></div></article>
+          <article class="stack-card stack-operations"><div class="stack-card-top"><span class="stack-number">05</span><span class="stack-symbol symbol-ops" aria-hidden="true">↗</span></div><span class="stack-label">OPERATIONS</span><h3>Docker + Render</h3><p>A containerized service with health checks, request limits, queued work, and reconnect-aware session restore.</p><div class="stack-tags"><span>Health endpoint</span><span>Rate limits</span><span>Render</span></div></article>
+        </div>
+        <p class="protocol-note"><span aria-hidden="true">ⓘ</span> The WhatsApp connection uses Baileys, an unofficial WhatsApp Web client library; it is not the official WhatsApp Cloud API.</p>
+      </section>
+
+      <section class="milestone-section" id="milestones" aria-labelledby="milestone-title">
+        <div class="section-shell milestone-inner">
+          <div class="milestone-intro"><div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> The build, in milestones</div><h2 id="milestone-title">A stronger assistant,<br /><em>one iteration at a time.</em></h2><p>The project grew from message handling into a more capable system: richer conversations, useful tools, and deployment recovery.</p><a class="milestone-link" href="#top">Back to the beginning <span aria-hidden="true">↑</span></a></div>
+          <div class="timeline">
+            <article class="timeline-item"><div class="timeline-marker"><span></span></div><div class="timeline-date">NOV 2026 <span>01</span></div><div class="timeline-copy"><h3>Conversation gets context</h3><p>Added chat history, summaries, language preferences, and safer routing so replies can follow the thread instead of treating every message as new.</p></div></article>
+            <article class="timeline-item"><div class="timeline-marker"><span></span></div><div class="timeline-date">NOV 2026 <span>02</span></div><div class="timeline-copy"><h3>Tools make answers actionable</h3><p>Expanded the modular harness for memory, contacts, groups, web research, reminders, documents, voice, and media tasks.</p></div></article>
+            <article class="timeline-item"><div class="timeline-marker"><span></span></div><div class="timeline-date">NOV 2026 <span>03</span></div><div class="timeline-copy"><h3>Reliability becomes part of the product</h3><p>Introduced bounded queues, retry handling, request safeguards, health monitoring, and a cleaner plugin error path.</p></div></article>
+            <article class="timeline-item"><div class="timeline-marker"><span></span></div><div class="timeline-date">NOV 2026 <span>04</span></div><div class="timeline-copy"><h3>Linked sessions survive deploys</h3><p>Added database-backed session bundles and restore logic so a deployment can recover the registered WhatsApp session without pairing again.</p></div></article>
+            <article class="timeline-item"><div class="timeline-marker"><span></span></div><div class="timeline-date">NOV 2026 <span>05</span></div><div class="timeline-copy"><h3>Documents and tools get sharper</h3><p>Improved PDF reading and tool reliability, with more careful source handling and clearer failure responses.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section section-shell">
+        <div class="closing-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 10.5A5.5 5.5 0 0 1 13.5 5h14A5.5 5.5 0 0 1 33 10.5v9a5.5 5.5 0 0 1-5.5 5.5h-7l-7.8 6v-6.2A5.5 5.5 0 0 1 8 19.5v-9Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" /><path d="M15 15h11M15 20h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg></div>
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span> Made for the way people already talk</div><h2>Keep the conversation.<br /><em>Make the next step easier.</em></h2></div>
+        <a class="button button-primary closing-button" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main section-shell">
+        <a class="brand brand-footer" href="#top" aria-label="ForgeLabs Assistant home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 10.5A5.5 5.5 0 0 1 13.5 5h14A5.5 5.5 0 0 1 33 10.5v9a5.5 5.5 0 0 1-5.5 5.5h-7l-7.8 6v-6.2A5.5 5.5 0 0 1 8 19.5v-9Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" /><path d="M15 15h11M15 20h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /><circle cx="31.5" cy="30.5" r="4.5" fill="#C8EF78" stroke="#152A27" stroke-width="1.5" /></svg></span><span class="brand-copy"><strong>ForgeLabs</strong><span>Conversational assistant</span></span></a>
+        <p>Built to make a good conversation more useful.</p>
+        <nav class="footer-links" aria-label="Footer navigation"><a href="#capabilities">Capabilities</a><a href="#how-it-works">How it works</a><a href="#stack">Technology</a><a href="#milestones">Milestones</a></nav>
+      </div>
+      <div class="footer-bottom section-shell"><span>© 2026 ForgeLabs Assistant</span><span>Photos by <a href="https://unsplash.com/photos/woman-using-smartphone-in-cafe-lTYOzSMb1cE" target="_blank" rel="noreferrer">Vitaly Gariev on Unsplash</a> · examples are illustrative</span><span>Made with care <b>✳</b></span></div>
+    </footer>
+  </body>
+</html>

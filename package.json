@@ -1,0 +1,14 @@
+{
+  "name": "forgelabs-assistant-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone landing page for the ForgeLabs WhatsApp assistant",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
